@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <div class="nav-logo">🛒 ShopEasy</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+            <div id="auth-links"></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">My Cart</h2>
+
+        <div class="cart-layout">
+            <!-- Cart Items -->
+            <div id="cart-items" class="cart-items">
+                <div class="loading">Loading cart...</div>
+            </div>
+
+            
+            <div class="cart-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Items:</span>
+                    <span id="summary-items">0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Total:</span>
+                    <span id="summary-total">Rs. 0</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Grand Total:</span>
+                    <span id="summary-grand">Rs. 0</span>
+                </div>
+
+                <!-- Shipping Address -->
+                <div class="shipping-form">
+                    <h4>Shipping Address</h4>
+                    <input type="text" id="street" placeholder="Street Address" />
+                    <input type="text" id="city" placeholder="City" />
+                    <input type="text" id="country" placeholder="Country" />
+
+                    <!-- Payment Method -->
+                    <h4 style="margin-top: 16px;">Payment Method</h4>
+                    <div class="payment-option selected" id="cod-option">
+                        <input
+                            type="radio"
+                            name="payment"
+                            id="cod"
+                            value="cash_on_delivery"
+                            checked
+                        />
+                        <label for="cod">
+                            <span class="payment-icon">💵</span>
+                            <div>
+                                <strong>Cash on Delivery</strong>
+                                <p>Pay when your order arrives</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <button class="btn-checkout" onclick="placeOrder()">
+                    Place Order
+                </button>
+
+                <button class="btn-clear" onclick="clearCart()">
+                    Clear Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/cart.js"></script>
+
+</body>
+</html>

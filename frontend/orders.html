@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - My Orders</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/orders.css">
+</head>
+<body>
+
+
+    <nav class="navbar">
+        <div class="nav-logo">🛒 ShopEasy</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+            <div id="auth-links"></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">📦 My Orders</h2>
+        <div id="orders-list">
+            <div class="loading">Loading orders...</div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/orders.js"></script>
+
+</body>
+</html>

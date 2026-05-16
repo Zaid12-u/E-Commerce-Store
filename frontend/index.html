@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <div class="nav-logo">🛒 ShopEasy</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+            <div id="auth-links">
+                <!-- Login hone ke baad JS se change hoga -->
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="hero">
+        <h1>Welcome to ShopEasy</h1>
+        <p>Best products at best prices!</p>
+    </div>
+
+    
+    <div class="filter-section">
+        <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+        <button class="filter-btn" onclick="filterProducts('electronics')">Electronics</button>
+        <button class="filter-btn" onclick="filterProducts('clothing')">Clothing</button>
+        <button class="filter-btn" onclick="filterProducts('shoes')">Shoes</button>
+        <button class="filter-btn" onclick="filterProducts('accessories')">Accessories</button>
+    </div>
+
+    
+    <div class="container">
+        <h2 class="section-title">Our Products</h2>
+        <div id="products-grid" class="products-grid">
+            <!-- Products JS se load honge -->
+            <div class="loading">Loading products...</div>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <p>© 2024 ShopEasy. All rights reserved.</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/products.js"></script>
+
+</body>
+</html>

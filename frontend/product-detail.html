@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Product Detail</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product-detail.css">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <div class="nav-logo">🛒 ShopEasy</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart <span id="cart-count" class="cart-badge">0</span></a>
+            <div id="auth-links"></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- Back Button -->
+        <button class="btn-back" onclick="window.history.back()">
+            ← Back
+        </button>
+
+        <!-- Product Detail -->
+        <div id="product-detail">
+            <div class="loading">Loading product...</div>
+        </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/product-detail.js"></script>
+
+</body>
+</html>
